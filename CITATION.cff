@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use BW-2DBPP-PRISM or its verified 500-benchmark 2D-BPP coordinate certificates, please cite this work."
+title: "BW-2DBPP-PRISM: Clean-Room Native C++20/OpenMP Solver for the 2D Orthogonal Bin Packing Problem"
+authors:
+  - family-names: Aslam
+    given-names: Deen
+    affiliation: BespokeWorks AI Ltd
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: BespokeWorks AI Ltd
+date-released: 2026-12-27
+license: MIT
+url: "https://github.com/c1theo/BW-2DBPP-PRISM"
